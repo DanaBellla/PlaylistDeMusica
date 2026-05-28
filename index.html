@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Criador de Lista de Músicas</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>Criador de Lista de Músicas</h1>
+
+      <form id="song-form" class="form" autocomplete="off">
+        <div class="field">
+          <label for="title">Título da música</label>
+          <input id="title" name="title" placeholder="Digite o título" required />
+        </div>
+        <div class="field">
+          <label for="artist">Artista (opcional)</label>
+          <input id="artist" name="artist" placeholder="Digite o artista" />
+        </div>
+        <div class="actions">
+          <button type="submit" id="add-btn">Adicionar</button>
+          <button type="button" id="clear-btn" class="danger">Limpar tudo</button>
+        </div>
+      </form>
+
+      <section>
+        <h2>Minha Lista</h2>
+        <ul id="song-list" class="list"></ul>
+      </section>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
